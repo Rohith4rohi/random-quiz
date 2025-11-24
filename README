@@ -1,0 +1,93 @@
+📄 Profile Card Webpage – README
+
+This project is a simple and elegant Profile Card Webpage built using HTML and CSS.
+It displays a centered card containing a profile image, name, bio, and social media buttons.
+The design includes a soft gradient background, rounded card edges, and hover effects.
+
+📌 Project Overview
+
+The goal of this project is to create a visually appealing personal profile card that can be used as a portfolio component, resume section, or landing page.
+
+The webpage is:
+
+🎨 Clean and modern
+
+📱 Responsive
+
+✨ Built using only HTML & CSS
+
+🧩 Easy to modify (colors, image, text, social links)
+
+📁 Project Structure
+/project-folder
+│── index.html
+│── styles.css
+│── README.md
+
+🧱 Files Explanation
+1. index.html
+
+The main structure of the webpage.
+It contains:
+
+Profile avatar
+
+Name
+
+Short bio
+
+Social media buttons
+
+2. styles.css
+
+Handles all the webpage styling:
+
+Gradient background
+
+Card layout
+
+Avatar border
+
+Button hover effects
+
+Fonts & spacing
+
+🚀 How to Run the Project
+
+Download or clone the project folder
+
+Make sure both files (index.html and styles.css) are in the same directory
+
+Open index.html in any browser (Chrome, Firefox, Edge)
+
+That's it! The webpage will display exactly like the design.
+
+🎨 Customization Options
+
+You can easily modify:
+
+Element	Where to Edit
+Name	index.html
+Bio/Description	index.html
+Profile Image	Replace the <img src=""> path
+Button Text & Links	index.html
+Colors	styles.css
+Font Styles	styles.css
+📸 Preview Screenshot
+
+You can add your own preview here:
+
+![Profile Card Preview](screenshot.png)
+
+📌 Requirements
+
+Ensure all files remain in the same folder
+
+No external libraries or frameworks required
+
+Works on all modern browsers
+
+✨ Author
+
+Created by Rohith
+Feel free to modify and use it in your own portfolio!
